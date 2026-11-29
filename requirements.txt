@@ -1,0 +1,4 @@
+pandas>=2.0
+streamlit>=1.46
+pydeck>=0.8
+websockets>=12.0
